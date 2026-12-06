@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f7d84a"><meta name="description" content="ZYANXAN AM TOOLS — kumpulan tools gratis dengan desain Neo-Brutalism.">
+  <title>ZYANXAN AM TOOLS</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="splashScreen" class="splash-screen" aria-label="Memuat website">
+    <div class="splash-card">
+      <div class="splash-mark">Z<span>✳</span></div>
+      <p class="splash-kicker">WELCOME TO</p>
+      <h1>ZYANXAN<br><span>AM TOOLS</span></h1>
+      <div class="splash-track"><i></i></div>
+      <p id="splashStatus" class="splash-status">MENYIAPKAN TOOLS...</p>
+    </div>
+  </div>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#dashboard"><span class="brand-mark">ZX</span><span>ZYANXAN<br><b>AM TOOLS</b></span></a>
+      <div class="side-label">MENU UTAMA</div>
+      <nav>
+        <a class="nav-link active" href="#dashboard" data-page="dashboard">▦ <span>Dashboard</span></a>
+        <div class="side-label">FITUR</div>
+        <a class="nav-link" href="#alight" data-page="alight">✦ <span>Alight Motion</span></a>
+        <a class="nav-link" href="#hd-foto" data-page="hd-foto">▧ <span>HD Foto</span><i>FREE</i></a>
+        <a class="nav-link" href="#hd-video" data-page="hd-video">▶ <span>HD Video</span><i>FREE</i></a>
+        <a class="nav-link" href="#ai" data-page="ai">✳ <span>AI ZYANXAN</span></a>
+        <div class="side-label">AKUN</div>
+        <a class="nav-link" href="#chat" data-page="chat">▤ <span>Global Chat</span></a>
+        <a class="nav-link" href="#profile" data-page="profile">◉ <span>Profile</span></a>
+        <div class="side-label">LAINNYA</div>
+        <a class="nav-link" href="#owner" data-page="owner" id="ownerNav" hidden>♛ <span>Menu Owner</span></a>
+        <a class="nav-link" href="#announcement" data-page="announcement">▣ <span>Pengumuman</span></a>
+        <a class="nav-link" href="#request" data-page="request">✉ <span>Request Fitur</span></a>
+        <a class="nav-link" href="#contact" data-page="contact">↗ <span>Hubungi Owner</span></a>
+      </nav>
+      <div class="sidebar-bottom"><div class="status-dot"></div><span>TOOLS GRATIS • V1</span></div>
+    </aside>
+    <main class="main-area">
+      <header class="topbar"><button id="menuBtn" class="icon-btn" aria-label="Buka menu">☰</button><div><small>WORKSPACE / <span id="pageName">DASHBOARD</span></small><b>ZYANXAN AM TOOLS</b></div><div class="top-actions"><span id="topRole" class="role-pill">USER</span></div></header>
+      <div id="announcementBar" class="announcement-bar" hidden></div>
+      <section class="page active-page" id="dashboard">
+        <div class="hero-banner"><div><span class="sticker">100% FREE ACCESS</span><p class="eyebrow">WELCOME TO THE WORKSPACE</p><h1>TOOLS GRATIS.<br><span>TANPA RIBET.</span></h1><p>Semua kebutuhan Alight Motion dan tools kreatif dalam satu tempat.</p><a class="yellow-btn" href="#alight" data-go="alight">MULAI SEKARANG ↗</a></div><div class="hero-shape"><div class="shape-star">✳</div><div class="shape-box">ZX<br>TOOLS</div><div class="shape-tag">NO<br>PAYWALL</div></div></div>
+        <div class="section-head"><div><p class="eyebrow">EXPLORE</p><h2>TOOLS PILIHAN</h2></div><span class="tag">FREE FOREVER*</span></div>
+        <div class="tool-grid">
+          <a class="tool-card yellow" href="#alight" data-go="alight"><span class="card-icon">✦</span><small>MAIN TOOL</small><h3>ALIGHT<br>MOTION</h3><p>Magic Link, preset, dan utilitas AM.</p><b>BUKA TOOL ↗</b></a>
+          <a class="tool-card pink" href="#hd-foto" data-go="hd-foto"><span class="card-icon">▧</span><small>IMAGE</small><h3>HD<br>FOTO</h3><p>Ruang peningkatan kualitas foto.</p><b>BUKA TOOL ↗</b></a>
+          <a class="tool-card blue" href="#hd-video" data-go="hd-video"><span class="card-icon">▶</span><small>VIDEO</small><h3>HD<br>VIDEO</h3><p>Ruang peningkatan kualitas video.</p><b>BUKA TOOL ↗</b></a>
+          <a class="tool-card green" href="#ai" data-go="ai"><span class="card-icon">✳</span><small>ARTIFICIAL INTELLIGENCE</small><h3>AI<br>ZYANXAN</h3><p>Asisten AI untuk kebutuhan kreatif.</p><b>BUKA TOOL ↗</b></a>
+        </div>
+        <div class="notice-card"><b>CATATAN LAYANAN</b><p>Website ini tidak mengenakan biaya langganan. Ketersediaan tiap alat bergantung pada API gratis yang aktif dan kuota penyedia layanan. Kami tidak akan menyebut fitur berbayar sebagai fitur gratis.</p></div>
+      </section>
+      <section class="page" id="alight"><div class="page-heading"><p class="eyebrow">MAIN FEATURE / 01</p><h1>ALIGHT <span>MOTION</span></h1><p>Integrasi QSR API dan referensi API preset Alight Motion.</p></div>
+        <div class="feature-grid"><article class="feature-panel yellow-panel"><span class="panel-number">01 / QSR</span><h2>MAGIC LINK</h2><label>Email Alight Motion<input id="amEmail" type="email" placeholder="email@example.com"></label><button class="black-btn full" id="sendMagicLinkBtn">KIRIM MAGIC LINK →</button><label>Magic Link dari email<input id="amMagicLink" type="url" placeholder="https://..."></label><button class="black-btn full" id="verifyMagicLinkBtn">VERIFIKASI LINK</button><div id="amStatus" class="status-box">API siap setelah konfigurasi Vercel.</div></article>
+        <article class="feature-panel"><span class="panel-number">02 / PRESET</span><h2>PRESET & XML</h2><div class="integration-item"><b>SAIRIHOST API</b><p>Ambil informasi preset Alight Motion dari share link.</p><a href="https://github.com/search?q=SairiHost+Alight+Motion+API&type=repositories" target="_blank" rel="noreferrer">LIHAT REFERENSI ↗</a></div><div class="integration-item"><b>ALIGHT MOTION API GITHUB</b><p>Dokumentasi dan referensi integrasi pihak ketiga.</p><a href="https://github.com/search?q=Alight+Motion+API&type=repositories" target="_blank" rel="noreferrer">CARI DI GITHUB ↗</a></div><div class="integration-item"><b>ZAPI ALIGHT MOTION</b><p>Pencarian preset dan konversi gambar ke XML. Endpoint perlu dikonfirmasi sebelum diaktifkan.</p><a href="https://github.com/search?q=Zapi+Alight+Motion&type=repositories" target="_blank" rel="noreferrer">CARI REFERENSI ↗</a></div></article></div>
+      </section>
+      <section class="page" id="hd-foto"><div class="page-heading"><p class="eyebrow">IMAGE WORKSPACE / 02</p><h1>HD <span>FOTO</span></h1><p>Modul peningkatan resolusi foto.</p></div><div class="empty-tool"><div class="big-icon">▧</div><h2>IMAGE UPSCALER</h2><p>Antarmuka fitur sudah disiapkan. Untuk mengaktifkan pemrosesan tanpa biaya, perlu endpoint penyedia yang benar-benar memiliki kuota gratis. Tidak ada API berbayar yang akan dipanggil diam-diam.</p><span class="tag orange">MENUNGGU API GRATIS</span></div></section>
+      <section class="page" id="hd-video"><div class="page-heading"><p class="eyebrow">VIDEO WORKSPACE / 03</p><h1>HD <span>VIDEO</span></h1><p>Modul peningkatan kualitas video.</p></div><div class="empty-tool"><div class="big-icon">▶</div><h2>VIDEO UPSCALER</h2><p>Modul siap dikembangkan. Pemrosesan video HD membutuhkan layanan dengan kuota gratis yang jelas; endpoint berbayar tidak akan digunakan.</p><span class="tag orange">MENUNGGU API GRATIS</span></div></section>
+      <section class="page" id="ai">
+        <div class="page-heading"><p class="eyebrow">AI WORKSPACE / 04</p><h1>AI <span>ZYANXAN</span></h1><p>Asisten AI hybrid untuk percakapan umum dan panduan website ZYANXAN AM TOOLS.</p></div>
+        <div class="ai-workspace">
+          <div class="ai-toolbar"><div><b>✳ ZYANXAN AI</b><small>OPENROUTER • HYBRID ASSISTANT</small></div><button type="button" id="aiClearBtn" class="outline-btn">CHAT BARU ↻</button></div>
+          <div class="ai-mode-switch" role="group" aria-label="Mode AI"><button type="button" class="ai-mode active" data-ai-mode="chat">AI CHAT</button><button type="button" class="ai-mode" data-ai-mode="website">WEBSITE ASSISTANT</button></div>
+          <div id="aiModeDescription" class="ai-mode-description">Tanyakan apa saja dan diskusikan ide dengan ZYANXAN AI.</div>
+          <div id="aiMessages" class="ai-messages" aria-live="polite"><article class="ai-message assistant"><b>ZYANXAN AI</b><p>Halo! Aku ZYANXAN AI. Pilih mode AI Chat atau Website Assistant, lalu tulis pertanyaanmu.</p></article></div>
+          <form id="aiChatForm" class="ai-chat-form"><textarea id="aiInput" maxlength="2000" rows="2" placeholder="Tulis pesan untuk ZYANXAN AI..." required></textarea><button id="aiSendBtn" class="black-btn" type="submit">KIRIM ↗</button></form>
+          <p class="ai-disclaimer">Jawaban AI dapat keliru. Jangan kirim password, API Key, atau data rahasia. Riwayat chat hanya disimpan sementara di halaman ini.</p>
+        </div>
+      </section>
+      <section class="page" id="chat"><div class="page-heading"><p class="eyebrow">COMMUNITY / 05</p><h1>GLOBAL <span>CHAT</span></h1><p>Ngobrol dengan pengguna lain secara realtime.</p></div><div class="chat-panel"><div class="chat-top"><b>PUBLIC LOBBY</b><span id="chatConnection" class="tag">MENYAMBUNG...</span></div><div id="chatMessages" class="chat-messages"><div class="chat-empty">Memuat ruang obrolan...</div></div><form id="chatForm" class="chat-form"><input id="chatMessage" maxlength="500" placeholder="Tulis pesan..." required><button class="black-btn">KIRIM ↗</button></form><p class="tiny">Kamu masuk otomatis sebagai pengguna. Pesan maksimal 500 karakter.</p></div></section>
+      <section class="page" id="profile"><div class="page-heading"><p class="eyebrow">ACCOUNT / 06</p><h1>MY <span>PROFILE</span></h1><p>Atur identitas akun dan status premium.</p></div><div class="profile-panel"><div class="profile-avatar" id="profileAvatar">?</div><div class="profile-fields"><label>Username<input id="profileUsername" maxlength="24" placeholder="username"></label><label>Upload foto profil<input id="profileAvatarFile" type="file" accept="image/png,image/jpeg,image/webp"></label><label>Atau URL foto (opsional)<input id="profileAvatarUrl" type="url" placeholder="https://..."></label><button id="saveProfile" class="yellow-btn">SIMPAN PROFILE</button></div><div class="profile-meta"><span>ROLE</span><b id="profileRole">GUEST</b><span>STATUS</span><b id="profilePremium">FREE USER</b><span>ID SESSION</span><b id="profileEmail">Membuat sesi...</b></div></div></section>
+      <section class="page" id="announcement"><div class="page-heading"><p class="eyebrow">UPDATES / 07</p><h1>PENGU<span>UMUMAN</span></h1><p>Informasi terbaru dari pengelola website.</p></div><div id="announcementList" class="announcement-list"><article class="notice-card">Belum ada pengumuman.</article></div></section>
+      <section class="page" id="request"><div class="page-heading"><p class="eyebrow">COMMUNITY INPUT / 08</p><h1>REQUEST <span>FITUR</span></h1><p>Kirim ide fitur yang ingin kamu tambahkan.</p></div><div class="request-panel"><label>Nama fitur<input id="requestTitle" maxlength="80" placeholder="Contoh: Image to XML"></label><label>Deskripsi<textarea id="requestDescription" maxlength="1000" rows="5" placeholder="Jelaskan fitur yang kamu inginkan..."></textarea></label><button id="sendRequest" class="yellow-btn">KIRIM REQUEST ↗</button><div id="myRequests" class="my-requests"></div></div></section>
+      <section class="page" id="contact"><div class="page-heading"><p class="eyebrow">CONTACT / 09</p><h1>HUBUNGI <span>OWNER</span></h1><p>Hubungi pengelola untuk pertanyaan atau kerja sama.</p></div><div class="empty-tool"><div class="big-icon">↗</div><h2>OWNER CONTACT</h2><p id="ownerContactText">Kontak owner belum diatur.</p><a id="ownerContactLink" class="yellow-btn" href="#" hidden>HUBUNGI OWNER ↗</a></div></section>
+      <section class="page" id="owner"><div class="page-heading"><p class="eyebrow">RESTRICTED WORKSPACE</p><h1>OWNER <span>CONTROL</span></h1><p>Panel manajemen website. Akses berdasarkan role di database.</p></div><div class="owner-grid">
+        <article class="owner-card" data-owner-only><h3>PENGUMUMAN</h3><label>Judul<input id="announcementTitle" maxlength="100"></label><label>Isi<textarea id="announcementBody" rows="3" maxlength="1000"></textarea></label><button id="saveAnnouncement" class="yellow-btn">SIMPAN PENGUMUMAN</button></article>
+        <article class="owner-card" data-owner-only><h3>SET BANNER</h3><label>URL gambar banner<input id="bannerUrl" type="url" placeholder="https://..."></label><button id="saveBanner" class="yellow-btn">SIMPAN BANNER</button></article>
+        <article class="owner-card" data-owner-only><h3>LIMIT HARIAN</h3><label>Limit penggunaan per user<input id="dailyLimit" type="number" min="1" max="1000" value="10"></label><button id="saveLimit" class="yellow-btn">SIMPAN LIMIT</button></article>
+        
+        <article class="owner-card" data-owner-only><h3>PREMIUM USER</h3><label>Username user<input id="premiumUsername" placeholder="username"></label><div class="button-row"><button id="grantPremium" class="yellow-btn">AKTIFKAN</button><button id="revokePremium" class="outline-btn">NONAKTIFKAN</button></div></article>
+        <article class="owner-card" data-owner-only><h3>KONTAK OWNER</h3><label>Link WhatsApp / Telegram<input id="contactUrl" type="url" placeholder="https://wa.me/..."></label><button id="saveContact" class="yellow-btn">SIMPAN KONTAK</button></article>
+        <article class="owner-card wide"><h3>MANAJEMEN USER</h3><div id="userManagement" class="admin-list">Data pengguna akan muncul di sini.</div></article>
+        <article class="owner-card wide"><h3>KELOLA REQUEST FITUR</h3><div id="requestManagement" class="admin-list">Belum ada request.</div></article>
+      </div></section>
+      <footer class="footer"><b>ZYANXAN AM TOOLS</b><span>NEO-BRUTALISM • FREE TOOLS</span></footer>
+    </main>
+  </div>
+  <div id="toast" class="toast" role="status"></div>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="supabase-config.js"></script><script src="app.js"></script>
+</body></html>
